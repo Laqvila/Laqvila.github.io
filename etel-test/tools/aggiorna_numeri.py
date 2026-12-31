@@ -31,7 +31,7 @@ OUT = os.path.join(SITE, "assets", "data", "numeri.json")
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "it-IT,it;q=0.9"})
     with urllib.request.urlopen(req, timeout=45) as r:
-        return r.read().decode("utf-8", "ignore")
+        return r.read(5_000_000).decode("utf-8", "ignore")   # la scheda pesa poche centinaia di KB
 
 
 def to_text(page):
@@ -93,6 +93,7 @@ def plausible(d):
     ok = (0 < d.get("presenza_pct", 0) <= 100
           and 1000 < d.get("votazioni", 0) < 100000
           and 0 <= d.get("fiducia", 0) < 1000
+          and 0 <= d.get("ribelli", 0) < 10000
           and 0 <= d.get("ddl", 0) < 200)
     if "affidabilita" in d and not (0 < d["affidabilita"] <= 100):
         return False
