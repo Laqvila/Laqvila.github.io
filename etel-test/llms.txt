@@ -1,0 +1,53 @@
+# Etelwardo Sigismondi — Senatore della Repubblica
+
+> Attività parlamentare, dossier sui temi dell'Abruzzo, comunicati e rassegna stampa del Senatore Etelwardo Sigismondi. Dati verificati e fonti ufficiali.
+
+Sito ufficiale del Senatore Etelwardo Sigismondi. Le pagine sono disponibili in italiano (lingua principale), inglese (/en/), francese (/fr/), spagnolo (/es/) e tedesco (/de/).
+
+## Pagine principali
+
+- [Home](https://laqvila.github.io/etel-test/): panoramica, stato del mandato e ultime notizie
+- [Chi sono: biografia e percorso politico](https://laqvila.github.io/etel-test/chi-sono.html)
+- [Attività parlamentare: commissioni, disegni di legge, presenze](https://laqvila.github.io/etel-test/attivita.html)
+- [Dossier sui temi dell'Abruzzo](https://laqvila.github.io/etel-test/dossier.html)
+- [Tutti i comunicati](https://laqvila.github.io/etel-test/comunicati.html)
+- [Dal territorio](https://laqvila.github.io/etel-test/dal-territorio.html)
+- [Rassegna stampa](https://laqvila.github.io/etel-test/rassegna-stampa.html)
+- [Documenti e fonti ufficiali](https://laqvila.github.io/etel-test/documenti.html)
+- [Contatti](https://laqvila.github.io/etel-test/contatti.html)
+
+## Dossier
+
+- [Tribunali sub-provinciali d'Abruzzo](https://laqvila.github.io/etel-test/dossier/tribunali-sub-provinciali-abruzzo.html): Avezzano, Lanciano, Sulmona e Vasto: dalle proroghe annuali al disegno di legge del Governo per la stabilizzazione (aggiornato al 2026-12-22)
+- [Infrastrutture e collegamenti](https://laqvila.github.io/etel-test/dossier/infrastrutture-collegamenti-abruzzo.html): Ferrovia Pescara-Roma, Strada dei Parchi (A24-A25), la sicurezza della Trignina e il ponte sul Trigno (aggiornato al 2026-11-10)
+- [Marcinelle: monumento nazionale a Manoppello](https://laqvila.github.io/etel-test/dossier/marcinelle-manoppello-monumento-nazionale.html): Il ddl S.1877 per dichiarare monumento nazionale la piazza Caduti di Marcinelle e la cappella delle Vittime, approvato dal Senato e trasmesso alla Camera (aggiornato al 2026-08-03)
+- [Ricostruzione post-sisma](https://laqvila.github.io/etel-test/dossier/ricostruzione-post-sisma.html): Dal DL Ricostruzione 2023 (Sigismondi relatore) alle scuole del cratere e alla legge quadro sulla ricostruzione post-calamità (aggiornato al 2025-03-12)
+
+## Comunicati recenti
+
+- [Tribunali abruzzesi, il Consiglio dei ministri approva la proroga: Avezzano, Lanciano, Sulmona e Vasto operativi per tutto il 2027](https://laqvila.github.io/etel-test/notizie/tribunali-abruzzesi-consiglio-dei-ministri-approva-proroga-2027.html) (2026-12-22)
+- [Casa, cedolare secca al 5% e Fondo per la prima casa nella manovra: «risposte concrete all’emergenza abitativa»](https://laqvila.github.io/etel-test/notizie/casa-sigismondi-fdi-governo-meloni-risposte-concrete-emergenza.html) (2026-11-18)
+- [Tribunali abruzzesi, chiuso in Commissione l’esame degli emendamenti: «il Governo Meloni mantiene gli impegni»](https://laqvila.github.io/etel-test/notizie/tribunali-abruzzesi-concluso-esame-emendamenti-commissione-governo-melon.html) (2026-11-11)
+- [Maltempo nel Chietino, Sigismondi replica a Menna e Legnini sulle risorse già stanziate](https://laqvila.github.io/etel-test/notizie/chieti-maltempo-sigismondi-fdi-mistificazione-propaganda-danni-menna.html) (2026-11-10)
+- [Nuovo ospedale di Vasto, aggiudicato l’appalto e prima pietra a inizio 2027](https://laqvila.github.io/etel-test/notizie/ospedale-vasto-sigismondi-fdi-aggiudicazione-appalto-svolta-attesa.html) (2026-11-06)
+- [Contratti di fiume, la commissione Ambiente del Senato approva la risoluzione Rosa, Sigismondi e Nocco](https://laqvila.github.io/etel-test/notizie/contratti-di-fiume-rosa-sigismondi-nocco-fdi-approvata.html) (2026-11-05)
+- [ColtivaItalia è legge, oltre un miliardo per l’agricoltura: «intervento di grande rilievo anche per l’Abruzzo»](https://laqvila.github.io/etel-test/notizie/coltivaitalia-sigismondi-fdi-intervento-di-grande-rilievo-anche.html) (2026-11-04)
+- [Chiesa di San Pietro a Vasto, la mostra dei fratelli Di Marco e l’idea di un’opera ispirata a Tresoldi](https://laqvila.github.io/etel-test/notizie/chiesa-san-pietro-vasto-sigismondi-fdi-mostra-memoria.html) (2026-11-04)
+- [Decreto Bollette, via libera della Commissione europea: «l’Italia vince la trattativa»](https://laqvila.github.io/etel-test/notizie/energia-sigismondi-fdi-con-meloni-italia-vince-trattativa.html) (2026-10-17)
+- [Caro carburanti, l’intervento in Aula: «il governo Meloni ha agito in modo incisivo e determinato»](https://laqvila.github.io/etel-test/notizie/carburanti-sigismondi-fdi-governo-meloni-incisivo-e-determinato.html) (2026-10-15)
+- [Nucleare, via libera definitivo del Senato: «scelta strategica per il futuro dell’Italia»](https://laqvila.github.io/etel-test/notizie/nucleare-sigismondi-fdi-scelta-strategica-per-futuro-italia.html) (2026-09-23)
+- [Abolizione del bollo auto e moto: «misura strutturale nell’interesse degli italiani»](https://laqvila.github.io/etel-test/notizie/bollo-auto-sigismondi-fdi-abolizione-misura-strutturale-nell.html) (2026-09-16)
+- [Legge elettorale, sì del Senato in seconda lettura: «dopo 35 anni al centro i cittadini»](https://laqvila.github.io/etel-test/notizie/legge-elettorale-sigismondi-fdi-dopo-35-anni-al.html) (2026-09-15)
+- [Legge elettorale, tornano le preferenze: «ripristinata la volontà popolare»](https://laqvila.github.io/etel-test/notizie/legge-elettorale-sigismondi-fdi-con-ritorno-preferenze-ripristinata.html) (2026-09-10)
+- [Quattro anni di governo Meloni: dall’Abruzzo oltre trecento persone alla manifestazione di Bari](https://laqvila.github.io/etel-test/notizie/governo-meloni-sigismondi-fdi-stabilita-e-autorevolezza-hanno.html) (2026-09-04)
+
+## Fonti ufficiali esterne
+
+- [Scheda del Senatore su Senato.it](https://www.senato.it/composizione/senatori/elenco-alfabetico/scheda-attivita?tab=datiAnag&did=36424)
+- [Openpolis: presenze e votazioni](https://parlamento19.openpolis.it/persone/etelwardo-sigismondi-1974-09-29)
+- [Wikipedia](https://it.wikipedia.org/wiki/Etelwardo_Sigismondi)
+
+## Opzionale
+
+- [Feed RSS dei comunicati](https://laqvila.github.io/etel-test/feed.xml)
+- [Sitemap](https://laqvila.github.io/etel-test/sitemap.xml)

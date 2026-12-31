@@ -1,0 +1,7 @@
+# laqvila.github.io: anteprima del sito di Etel in /etel-test/ e rinvii a mirkorocci.it.
+# Le pagine sono HTML statico senza front matter, quindi Jekyll le copia come sono.
+# etel-test/tools contiene gli script del workflow settimanale: restano nel
+# repository, che il workflow legge, ma non vengono pubblicati sul sito.
+exclude:
+  - README.md
+  - etel-test/tools
